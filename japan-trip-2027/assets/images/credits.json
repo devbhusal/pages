@@ -1,0 +1,98 @@
+{
+  "singapore": {
+    "title": "Gardens by the Bay from Marina Bay Sands",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Gardens_by_the_Bay_viewed_from_Marina_Bay_Sands_01.jpg",
+    "path": "assets/images/singapore.jpg"
+  },
+  "tokyo": {
+    "title": "Shibuya Crossing",
+    "author": "Kakidai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Shibuya_Crossing.jpg",
+    "path": "assets/images/tokyo.jpg"
+  },
+  "disney": {
+    "title": "Tokyo Disneyland Cinderella Castle",
+    "author": "Dick Thomas Johnson",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Disneyland_Cinderella_Castle_(53441923868).jpg",
+    "path": "assets/images/disney.jpg"
+  },
+  "sea": {
+    "title": "Mount Prometheus at Tokyo DisneySea",
+    "author": "Louiemantia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt_Prometheus_at_Tokyo_DisneySea.jpg",
+    "path": "assets/images/sea.jpg"
+  },
+  "fuji": {
+    "title": "Mount Fuji and cherry blossoms at Lake Kawaguchi",
+    "author": "Hrykt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_cherry_blossoms_from_Ubuyagasaki,_Lake_Kawaguchi_on_April_15,_2016.jpeg",
+    "path": "assets/images/fuji.jpg"
+  },
+  "hakone": {
+    "title": "Lake Ashi and torii gate, Hakone",
+    "author": "guiadejapon.es",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg",
+    "path": "assets/images/hakone.png"
+  },
+  "train": {
+    "title": "Shinkansen N700",
+    "author": "Artem.G",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700.jpg",
+    "path": "assets/images/train.jpg"
+  },
+  "kyoto": {
+    "title": "Yasaka Pagoda, Kyoto",
+    "author": "Moyan Brenn",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kyoto_(16042885718).jpg",
+    "path": "assets/images/kyoto.jpg"
+  },
+  "nara": {
+    "title": "Deer in Nara Park",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Deer_in_Nara_Park.jpg",
+    "path": "assets/images/nara.jpg"
+  },
+  "osaka": {
+    "title": "Dōtonbori at night",
+    "author": "Kristoffer Trolle",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C5%8Dtonbori_at_night,_Osaka_(19551420339).jpg",
+    "path": "assets/images/osaka.jpg"
+  },
+  "usj": {
+    "title": "Universal Studios Japan, Osaka",
+    "author": "J. Miers (Jtesla16)",
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Universal_Japan.JPG",
+    "path": "assets/images/usj.png"
+  },
+  "sentosa": {
+    "title": "Palawan Beach, Sentosa",
+    "author": "Ken Eckert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Palawan_Beach,_Singapore.jpg",
+    "path": "assets/images/sentosa.jpg"
+  }
+}
