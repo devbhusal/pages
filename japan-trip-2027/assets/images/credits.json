@@ -94,5 +94,13 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Palawan_Beach,_Singapore.jpg",
     "path": "assets/images/sentosa.jpg"
+  },
+  "changi": {
+    "title": "Rain Vortex, Jewel Changi Airport",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rain_Vortex_Jewel_Changi_Airport.jpg",
+    "path": "assets/images/changi.jpg"
   }
 }
